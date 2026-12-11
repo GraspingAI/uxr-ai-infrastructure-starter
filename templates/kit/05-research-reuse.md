@@ -1,15 +1,38 @@
 # Research AI test and reuse spec
 
-Version: 0.1 · Draft for review
+Version: 0.1 | Reusable starter
 
-Approved sources and gaps; supported questions; evidence and uncertainty boundaries; human review; test and result; change and retest.
+Use this in your own approved research environment. Start with one bounded problem. Replace the placeholders; leave unknowns explicit. Do not add confidential material to a public repository.
 
-## My working artifact
+## Approved sources and gaps
 
-[Complete for your own approved research environment.]
+[Your answer]
 
-## Review and maintenance
+## Supported questions
 
-Owner:
-Last reviewed:
-Next check:
+[Your answer]
+
+## Evidence and uncertainty requirements
+
+[Your answer]
+
+## Human review and escalation
+
+[Your answer]
+
+## Test question, expected behavior and observed result
+
+[Your answer]
+
+## Change and retest
+
+[Your answer]
+
+## Maintenance
+
+- Owner: [name or role]
+- Status: [draft / reviewed / superseded]
+- Last reviewed: [date]
+- Next check: [trigger or date]
+
+See the [connected fictional example](../../worked-example/README.md).
