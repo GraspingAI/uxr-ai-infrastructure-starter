@@ -32,6 +32,10 @@ Use this in your own approved research environment. Start with one bounded probl
 
 [Your answer]
 
+## Storage location and supporting materials
+
+[Where can a colleague find the workflow, inputs and tests?]
+
 ## Maintenance
 
 - Owner: [name or role]
