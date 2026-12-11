@@ -28,6 +28,10 @@ Use this in your own approved research environment. Start with one bounded probl
 
 [Your answer]
 
+## Reusable intake-to-planning workflow
+
+[Purpose, inputs, steps, output, reviewer, quality check and version; link an existing workflow if available.]
+
 ## Maintenance
 
 - Owner: [name or role]
