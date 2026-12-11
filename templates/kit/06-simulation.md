@@ -28,6 +28,10 @@ Use this in your own approved research environment. Start with one bounded probl
 
 [Your answer]
 
+## Comparison and peer challenge
+
+[Compare ungrounded and grounded responses; record a checked claim and verdict, then a peer challenge or not yet run.]
+
 ## Maintenance
 
 - Owner: [name or role]
