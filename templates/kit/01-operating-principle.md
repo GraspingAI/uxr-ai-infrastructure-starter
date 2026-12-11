@@ -1,15 +1,38 @@
 # Research operating principle
 
-Version: 0.1 · Draft for review
+Version: 0.1 | Reusable starter
 
-What claim or output needs review? What evidence warrants it? Who reviews it before reuse? What should be kept, qualified, verified or removed?
+Use this in your own approved research environment. Start with one bounded problem. Replace the placeholders; leave unknowns explicit. Do not add confidential material to a public repository.
 
-## My working artifact
+## Recurring situation and intended audience
 
-[Complete for your own approved research environment.]
+[Your answer]
 
-## Review and maintenance
+## Claim or output being reviewed
 
-Owner:
-Last reviewed:
-Next check:
+[Your answer]
+
+## Evidence needed to warrant the claim
+
+[Your answer]
+
+## Review decision: keep / qualify / verify / remove
+
+[Your answer]
+
+## Who reviews before it travels, and when
+
+[Your answer]
+
+## Reusable operating principle
+
+[Your answer]
+
+## Maintenance
+
+- Owner: [name or role]
+- Status: [draft / reviewed / superseded]
+- Last reviewed: [date]
+- Next check: [trigger or date]
+
+See the [connected fictional example](../../worked-example/README.md).
