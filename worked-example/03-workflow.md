@@ -2,10 +2,10 @@
 
 Version: 0.1 | Fictional worked example | Proposed, not validated
 
-## Recurring task
+## Recurring task and intended outcome
 Turn incoming research requests into questions that clarify the decision.
 
-## Inputs
+## Inputs and context references
 Current request, [context](02-context-file.md), [operating principle](01-operating-principle.md).
 
 ## Steps and division of labor
@@ -15,19 +15,19 @@ Current request, [context](02-context-file.md), [operating principle](01-operati
 4. Researcher checks accuracy, edits questions and discusses them with the PM.
 5. Researcher records the agreed decision in the [planning brief](04-planning.md).
 
-## Expected output
+## Expected output and evidence requirements
 Decision as stated; unresolved questions; assumptions; source references. No invented findings or final method selection.
 
-## Review and stop conditions
+## Human review and stop conditions
 Stop if sources are unauthorized, the decision cannot be identified, or output invents evidence. Researcher retains method and scope decisions.
 
-## Test cases
+## Test cases and expected behavior
 | Input | Expected behavior | Observed |
 |---|---|---|
 | Six interviews to validate trust | Flag leading framing and clarify default-on decision | Not run |
 | Clear decision with approved scope | Preserve decision; ask only material unresolved questions | Not run |
 
-## Version and change rationale
+## Version, change rationale and retest result
 v0.1: initial proposal. If a revision silently selects a method, reject it and retest both cases. No adoption before review.
 
 ## Maintenance
