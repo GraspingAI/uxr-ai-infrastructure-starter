@@ -1,10 +1,44 @@
 # UXR AI Infrastructure Starter
 
-A small, public example of what maintainable AI-enabled UX research infrastructure can look like.
+A portable working kit for UX researchers and research teams, created by GraspingAI for the UXR Institute course **Beyond Prompting: Building AI Infrastructure for UX Research**.
 
-Created by **GraspingAI** for the UXR Institute course **Beyond Prompting: Building AI Infrastructure for UX Research**.
+Use it to develop research practices that you can maintain, evaluate and carry between tools and teams.
 
-This is **not a prompt library** and not a prescription for how every research team should organize its work. It is a fictional, deliberately lightweight example of research memory: the maintained context around research work that lets someone else, later, understand and use it without reconstructing the backstory.
+## Start here
+
+**You do not need a GitHub account, programming experience or a particular AI tool.**
+
+- Want to build something for your own practice? Choose a template below.
+- Want to see how the pieces fit together? Read the [fictional Cyberdyne worked example](worked-example/README.md).
+- Want everything? On the repository's main page, select **Code → Download ZIP**. Unzip the folder on your computer. You can open the Markdown (.md) files in a text editor, copy their contents into your approved document system, or use them with an approved AI tool.
+
+Start with one recurring research problem. You do not need to complete all seven templates.
+
+## Your working kit
+
+| Piece | Use it when you need to… |
+| --- | --- |
+| [01 — Research operating principle](templates/kit/01-operating-principle.md) | Decide what an AI-generated claim needs before it can travel. |
+| [02 — Context file](templates/kit/02-context-file.md) | Make relevant research context reusable. |
+| [03 — Reusable workflow](templates/kit/03-workflow.md) | Repeat a task and test changes to how it works. |
+| [04 — Research planning brief](templates/kit/04-planning.md) | Clarify a decision before selecting a research method. |
+| [05 — Research AI test and reuse spec](templates/kit/05-research-reuse.md) | Evaluate an assistant that draws on existing research. |
+| [06 — Synthetic research use spec](templates/kit/06-simulation.md) | Define what generated research material can responsibly do. |
+| [07 — Research AI strategy](templates/kit/07-strategy.md) | Connect the pieces to a practical strategy and first 30 days. |
+
+## Make it yours, safely
+
+Keep your personal working kit in a location approved by your organization. This public repository contains fictional examples and blank templates. Never upload confidential research, participant information, employer material or credentials here or to a public fork.
+
+The templates are starting points. Adapt them to your needs, record what you change, and revisit them when the research context or workflow changes.
+
+## How this kit has evolved
+
+The original Cohort 1 starter focused on research memory. The Cohort 2 update extends it to seven connected practices. See the [change history](CHANGELOG.md). Earlier examples and their history remain available.
+
+If you are curious about version control, the [GitHub-lite guide](docs/github-lite.md) explains branches, commits, differences and review. You can use the kit without learning any of these first.
+
+## Original research-memory starter
 
 The course uses four practical jobs for research memory:
 
@@ -38,7 +72,7 @@ uxr-ai-infrastructure-starter/
 
 The example organization is **Cyberdyne Systems**, a fictional course case. The files are synthetic and exist only to demonstrate infrastructure patterns.
 
-## Start here
+## Using the original example
 
 You do not need Git or GitHub to use the underlying ideas in this repository. The same principles can be implemented in Google Drive, Docs, Sheets, Notion, a research repository, or another system your organization already uses.
 
