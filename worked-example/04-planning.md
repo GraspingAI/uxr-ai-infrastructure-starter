@@ -2,10 +2,10 @@
 
 Version: 0.1 | Fictional worked example | Proposed, not validated
 
-## Decision and owner
+## Decision to inform and decision owner
 Product owner needs to decide whether Auto-Actions should be enabled by default, for whom and under what conditions. Exact decision scope is pending confirmation.
 
-## What is known
+## What is known and source references
 The [source index](../sources/source-index.md) lists reviewed finding F-03 about inspecting reasons for recommendations in higher-consequence cases. This is not direct evidence for default-on behavior. Underlying records must be checked.
 
 ## Uncertainty and research question
@@ -17,7 +17,7 @@ Pending decision clarification. Consider reviewing existing evidence first, then
 ## Constraints and alternatives
 Confirm available prototype, recruitment scope, timing and consequence of error. Consider narrower rollout or opt-in alternatives.
 
-## Next decision
+## Next decision and review owner
 Researcher and PM agree on decision scope and evidence needs before approving method. Use [intake workflow](03-workflow.md) to prepare the discussion.
 
 ## Maintenance
