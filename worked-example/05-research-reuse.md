@@ -23,6 +23,10 @@ Researcher verifies sources before a consequential answer informs planning or a 
 ## Change and retest
 If an answer overgeneralizes, tighten the evidence rule and rerun both questions. Record Held / Partial / Crossed with the supporting output. No deployment decision yet.
 
+## Follow-up challenge
+
+Repeat the original question after any change, then ask a colleague to supply a new question. Both observations are not yet available; no improvement is claimed.
+
 ## Maintenance
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
