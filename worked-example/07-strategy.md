@@ -11,7 +11,7 @@ PMs request studies before clarifying the decision.
 ## How work could happen differently
 Use the [intake workflow](03-workflow.md) to draft clarification questions before research planning.
 
-## Context, evidence and infrastructure
+## Context, evidence and infrastructure needed
 Use [context](02-context-file.md), [source index](../sources/source-index.md), [planning brief](04-planning.md) and [reuse spec](05-research-reuse.md).
 
 ## Human responsibility
@@ -23,7 +23,7 @@ Compare current intake with AI-assisted intake on five approved historical reque
 ## My strategy in one sentence
 For research intake, we will use AI to draft clarification questions before agreeing on study scope, drawing on evidence/context from approved research records and intake criteria, while keeping decision framing and method selection with researchers, and evaluating unresolved questions, inappropriate assumptions and review time.
 
-## First 30 days
+## First 30 days: one move, people involved, evidence for continuing
 - Week 1: research lead selects five approved requests and defines comparison criteria with a colleague.
 - Week 2: draft and review the workflow.
 - Week 3: run paired comparisons and record results.
