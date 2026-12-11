@@ -8,16 +8,16 @@ A product manager wants a research claim to support a default-on decision.
 ## Claim or output being reviewed
 Illustrative AI draft: “Users trust Auto-Actions.”
 
-## Evidence needed
+## Evidence needed to warrant the claim
 The [source index](../sources/source-index.md) distinguishes reviewed findings from stakeholder assumptions and AI drafts. Its example F-03 concerns inspecting reasons before accepting recommendations in higher-consequence cases; it does not establish general trust or support default-on behavior.
 
-## Review decision
+## Review decision: keep / qualify / verify / remove
 REMOVE the broad claim from the proposed readout. VERIFY any narrower claim against the underlying approved sources before use.
 
-## Who reviews
+## Who reviews before it travels, and when
 The responsible researcher reviews consequential claims before sharing with the decision owner.
 
-## Reusable principle
+## Reusable operating principle
 No AI-generated claim travels as a research finding without traceable evidence and accountable review. Missing evidence remains a gap.
 
 ## Maintenance
