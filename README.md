@@ -10,7 +10,7 @@ Use it to develop research practices that you can maintain, evaluate and carry b
 
 - Want to build something for your own practice? Choose a template below.
 - Want to see how the pieces fit together? Read the [fictional Cyberdyne worked example](worked-example/README.md).
-- Want everything? On the repository's main page, select **Code → Download ZIP**. Unzip the folder on your computer. You can open the Markdown (.md) files in a text editor, copy their contents into your approved document system, or use them with an approved AI tool.
+- Want everything? On the repository page, select the version you want, then **Code → Download ZIP**. Unzip the folder on your computer. You can open the Markdown (.md) files in a text editor, copy their contents into your approved document system, or use them with an approved AI tool.
 
 Start with one recurring research problem. You do not need to complete all seven templates.
 
@@ -25,6 +25,10 @@ Start with one recurring research problem. You do not need to complete all seven
 | [05 — Research AI test and reuse spec](templates/kit/05-research-reuse.md) | Evaluate an assistant that draws on existing research. |
 | [06 — Synthetic research use spec](templates/kit/06-simulation.md) | Define what generated research material can responsibly do. |
 | [07 — Research AI strategy](templates/kit/07-strategy.md) | Connect the pieces to a practical strategy and first 30 days. |
+
+## Two kits, different jobs
+
+Your personal kit contains your own research context, workflows, decisions and strategy. Keep it private or share only through approved organizational channels. This shared starter contains blank templates and fictional examples you can adapt.
 
 ## Make it yours, safely
 
@@ -49,7 +53,7 @@ The course uses four practical jobs for research memory:
 
 A useful memory system does not decide whether an artifact is warranted. It makes the conditions for judgment visible.
 
-## What is in this repository?
+## What was in the original starter?
 
 ```text
 uxr-ai-infrastructure-starter/
@@ -88,7 +92,7 @@ If you *do* use GitHub, this repository is also a small example of versioned res
 
 The point is not Git itself. The point is to make consequential changes visible, reviewable, and reversible.
 
-If you want the non-scary version first, read [`docs/github-lite.md`](docs/github-lite.md). Pull request [#1](../../pull/1) is an intentionally small live example of **branch → commit → diff → review → merge**.
+If you want the non-scary version first, read [`docs/github-lite.md`](docs/github-lite.md). Pull request [#1](https://github.com/GraspingAI/uxr-ai-infrastructure-starter/pull/1) is an intentionally small live example of **branch → commit → diff → review → merge**.
 
 ## How to use this starter
 
