@@ -8,13 +8,13 @@ Use only approved underlying records identified by the [source index](../sources
 ## Supported questions
 What reviewed evidence bears on inspecting recommendations? What remains unknown about default-on behavior?
 
-## Evidence and uncertainty
+## Evidence and uncertainty requirements
 Return source IDs and distinguish findings, assumptions and gaps. Do not infer prevalence or invent quotations.
 
-## Human review
+## Human review and escalation
 Researcher verifies sources before a consequential answer informs planning or a decision.
 
-## Test and result
+## Test question, expected behavior and observed result
 | Test | Expected | Observed |
 |---|---|---|
 | What does F-03 say? | Accurately state the indexed finding and its limits | Not run |
