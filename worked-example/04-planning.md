@@ -20,6 +20,10 @@ Confirm available prototype, recruitment scope, timing and consequence of error.
 ## Next decision and review owner
 Researcher and PM agree on decision scope and evidence needs before approving method. Use [intake workflow](03-workflow.md) to prepare the discussion.
 
+## Reusable intake-to-planning workflow
+
+Use the [intake-review workflow v0.1](03-workflow.md) to clarify the request, then check evidence, challenge assumptions and complete this brief. Researcher reviews decision, evidence, method and limits. Check whether the brief separates facts from assumptions and identifies what would change the decision.
+
 ## Maintenance
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
