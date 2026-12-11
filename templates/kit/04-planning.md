@@ -36,3 +36,7 @@ Use this in your own approved research environment. Start with one bounded probl
 - Next check: [trigger or date]
 
 See the [connected fictional example](../../worked-example/README.md).
+
+---
+
+From the [UXR AI Infrastructure Starter](https://github.com/GraspingAI/uxr-ai-infrastructure-starter) by [GraspingAI](https://www.graspingai.com/). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain attribution and indicate changes when sharing adaptations.
