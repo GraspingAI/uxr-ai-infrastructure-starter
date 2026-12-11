@@ -24,3 +24,7 @@ Researcher and PM agree on decision scope and evidence needs before approving me
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
 [Blank template](../templates/kit/04-planning.md) · [Example index](README.md)
+
+---
+
+From the [UXR AI Infrastructure Starter](https://github.com/GraspingAI/uxr-ai-infrastructure-starter) by [GraspingAI](https://www.graspingai.com/). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain attribution and indicate changes when sharing adaptations.
