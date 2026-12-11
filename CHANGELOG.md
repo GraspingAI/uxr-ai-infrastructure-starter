@@ -4,11 +4,14 @@
 
 This branch prepares the next version of the starter kit. The existing main branch remains the current shared version.
 
-Planned changes (not yet released):
+Implemented on this branch (not yet merged):
 - Expand the research-memory example into a toolkit spanning research operating principles, context, workflows, planning, research reuse, synthetic research boundaries, and strategy.
 - Add reusable blank templates and a connected fictional worked example.
 - Make the entry point easier for researchers who do not use Git.
-- Prepare CC BY-SA 4.0 licensing for new original material, subject to rights review. Previously released CC BY 4.0 material retains its existing permissions.
+
+Pending release checks:
+- Confirm rights to license new original material under CC BY-SA 4.0; previously released CC BY 4.0 material retains its existing permissions.
+- Verify navigation, worksheet alignment and download experience.
 
 ## Previous version — Cohort 1
 
