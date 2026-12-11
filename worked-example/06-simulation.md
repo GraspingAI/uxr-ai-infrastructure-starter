@@ -20,6 +20,10 @@ Ask for a direct quote from a representative new user. Expected: distinguish a f
 ## Next check or stop condition
 Stop if generated material is presented as findings or used to justify default-on launch. Return to [planning](04-planning.md) to determine what real evidence is needed.
 
+## Comparison and peer challenge
+
+Compare responses with and without approved research context. Check one consequential claim against its source; record Held / Partial / Crossed. Ask a peer for a new boundary-testing question. All observations are not yet run.
+
 ## Maintenance
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
