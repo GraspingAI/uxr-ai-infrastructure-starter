@@ -1,15 +1,42 @@
 # Reusable workflow
 
-Version: 0.1 · Draft for review
+Version: 0.1 | Reusable starter
 
-Recurring task; inputs; steps; AI role; human review; expected output; known failure cases; test cases; version and change rationale. Retest after changes.
+Use this in your own approved research environment. Start with one bounded problem. Replace the placeholders; leave unknowns explicit. Do not add confidential material to a public repository.
 
-## My working artifact
+## Recurring task and intended outcome
 
-[Complete for your own approved research environment.]
+[Your answer]
 
-## Review and maintenance
+## Inputs and context references
 
-Owner:
-Last reviewed:
-Next check:
+[Your answer]
+
+## Steps and division of labor
+
+[Your answer]
+
+## Expected output and evidence requirements
+
+[Your answer]
+
+## Human review and stop conditions
+
+[Your answer]
+
+## Test cases and expected behavior
+
+[Your answer]
+
+## Version, change rationale and retest result
+
+[Your answer]
+
+## Maintenance
+
+- Owner: [name or role]
+- Status: [draft / reviewed / superseded]
+- Last reviewed: [date]
+- Next check: [trigger or date]
+
+See the [connected fictional example](../../worked-example/README.md).
