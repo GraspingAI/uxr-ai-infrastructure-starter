@@ -28,6 +28,10 @@ Use this in your own approved research environment. Start with one bounded probl
 
 [Your answer]
 
+## Follow-up challenge
+
+[Same-question retest and new-question challenge: record observations or not yet run.]
+
 ## Maintenance
 
 - Owner: [name or role]
