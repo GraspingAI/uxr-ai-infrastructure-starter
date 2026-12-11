@@ -34,3 +34,7 @@ v0.1: initial proposal. If a revision silently selects a method, reject it and r
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
 [Blank template](../templates/kit/03-workflow.md) · [Example index](README.md)
+
+---
+
+From the [UXR AI Infrastructure Starter](https://github.com/GraspingAI/uxr-ai-infrastructure-starter) by [GraspingAI](https://www.graspingai.com/). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Retain attribution and indicate changes when sharing adaptations.
