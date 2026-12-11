@@ -9,8 +9,9 @@ Implemented on this branch (not yet merged):
 - Add reusable blank templates and a connected fictional worked example.
 - Make the entry point easier for researchers who do not use Git.
 
+- License new original Cohort 2 material under CC BY-SA 4.0, preserving previously granted CC BY 4.0 permissions.
+
 Pending release checks:
-- Confirm rights to license new original material under CC BY-SA 4.0; previously released CC BY 4.0 material retains its existing permissions.
 - Verify navigation, worksheet alignment and download experience.
 
 ## Previous version — Cohort 1
