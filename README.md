@@ -1,10 +1,48 @@
 # UXR AI Infrastructure Starter
 
-A small, public example of what maintainable AI-enabled UX research infrastructure can look like.
+A portable working kit for UX researchers and research teams, created by GraspingAI for the UXR Institute course **Beyond Prompting: Building AI Infrastructure for UX Research**.
 
-Created by **GraspingAI** for the UXR Institute course **Beyond Prompting: Building AI Infrastructure for UX Research**.
+Use it to develop research practices that you can maintain, evaluate and carry between tools and teams.
 
-This is **not a prompt library** and not a prescription for how every research team should organize its work. It is a fictional, deliberately lightweight example of research memory: the maintained context around research work that lets someone else, later, understand and use it without reconstructing the backstory.
+## Start here
+
+**You do not need a GitHub account, programming experience or a particular AI tool.**
+
+- Want to build something for your own practice? Choose a template below.
+- Want to see how the pieces fit together? Read the [fictional Cyberdyne worked example](worked-example/README.md).
+- Want everything? On the repository page, select the version you want, then **Code → Download ZIP**. Unzip the folder on your computer. You can open the Markdown (.md) files in a text editor, copy their contents into your approved document system, or use them with an approved AI tool.
+
+Start with one recurring research problem. You do not need to complete all seven templates.
+
+## Your working kit
+
+| Piece | Use it when you need to… |
+| --- | --- |
+| [01 — Research operating principle](templates/kit/01-operating-principle.md) | Decide what an AI-generated claim needs before it can travel. |
+| [02 — Context file](templates/kit/02-context-file.md) | Make relevant research context reusable. |
+| [03 — Reusable workflow](templates/kit/03-workflow.md) | Repeat a task and test changes to how it works. |
+| [04 — Research planning brief](templates/kit/04-planning.md) | Clarify a decision before selecting a research method. |
+| [05 — Research AI test and reuse spec](templates/kit/05-research-reuse.md) | Evaluate an assistant that draws on existing research. |
+| [06 — Synthetic research use spec](templates/kit/06-simulation.md) | Define what generated research material can responsibly do. |
+| [07 — Research AI strategy](templates/kit/07-strategy.md) | Connect the pieces to a practical strategy and first 30 days. |
+
+## Two kits, different jobs
+
+Your personal kit contains your own research context, workflows, decisions and strategy. Keep it private or share only through approved organizational channels. This shared starter contains blank templates and fictional examples you can adapt.
+
+## Make it yours, safely
+
+Keep your personal working kit in a location approved by your organization. This public repository contains fictional examples and blank templates. Never upload confidential research, participant information, employer material or credentials here or to a public fork.
+
+The templates are starting points. Adapt them to your needs, record what you change, and revisit them when the research context or workflow changes.
+
+## How this kit has evolved
+
+The original Cohort 1 starter focused on research memory. The Cohort 2 update extends it to seven connected practices. See the [change history](CHANGELOG.md). Earlier examples and their history remain available.
+
+If you are curious about version control, the [GitHub-lite guide](docs/github-lite.md) explains branches, commits, differences and review. You can use the kit without learning any of these first.
+
+## Original research-memory starter
 
 The course uses four practical jobs for research memory:
 
@@ -15,7 +53,7 @@ The course uses four practical jobs for research memory:
 
 A useful memory system does not decide whether an artifact is warranted. It makes the conditions for judgment visible.
 
-## What is in this repository?
+## What was in the original starter?
 
 ```text
 uxr-ai-infrastructure-starter/
@@ -38,7 +76,7 @@ uxr-ai-infrastructure-starter/
 
 The example organization is **Cyberdyne Systems**, a fictional course case. The files are synthetic and exist only to demonstrate infrastructure patterns.
 
-## Start here
+## Using the original example
 
 You do not need Git or GitHub to use the underlying ideas in this repository. The same principles can be implemented in Google Drive, Docs, Sheets, Notion, a research repository, or another system your organization already uses.
 
@@ -54,7 +92,7 @@ If you *do* use GitHub, this repository is also a small example of versioned res
 
 The point is not Git itself. The point is to make consequential changes visible, reviewable, and reversible.
 
-If you want the non-scary version first, read [`docs/github-lite.md`](docs/github-lite.md). Pull request [#1](../../pull/1) is an intentionally small live example of **branch → commit → diff → review → merge**.
+If you want the non-scary version first, read [`docs/github-lite.md`](docs/github-lite.md). Pull request [#1](https://github.com/GraspingAI/uxr-ai-infrastructure-starter/pull/1) is an intentionally small live example of **branch → commit → diff → review → merge**.
 
 ## How to use this starter
 
@@ -93,13 +131,9 @@ The exact folder names matter less than whether the system preserves those relat
 
 ## License
 
-Except where otherwise noted, the original educational material in this repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You may share and adapt it, including commercially, with appropriate attribution and an indication of changes.
+New original Cohort 2 materials are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may share and adapt them, including commercially, with attribution, an indication of changes and the same or a compatible license for distributed adaptations.
 
-Suggested attribution: **“UXR AI Infrastructure Starter by GraspingAI, licensed CC BY 4.0.”**
-
-See `LICENSE` for details.
-
-The GraspingAI name, logos, and other trademarks are not licensed for reuse by the Creative Commons license.
+Earlier materials retain their [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) permissions. See [LICENSE](LICENSE) for scope, attribution and exclusions.
 
 ---
 
