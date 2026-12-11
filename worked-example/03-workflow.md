@@ -30,6 +30,10 @@ Stop if sources are unauthorized, the decision cannot be identified, or output i
 ## Version, change rationale and retest result
 v0.1: initial proposal. If a revision silently selects a method, reject it and retest both cases. No adoption before review.
 
+## Storage location and supporting materials
+
+This file is the workflow entry. Its test cases are above; approved inputs are linked in the context file. Store actual pilot results in an approved team location and link them here before adoption.
+
 ## Maintenance
 Owner: Cyberdyne Research (fictional). Review before pilot and whenever inputs or boundaries change.
 
