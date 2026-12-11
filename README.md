@@ -131,13 +131,9 @@ The exact folder names matter less than whether the system preserves those relat
 
 ## License
 
-Except where otherwise noted, the original educational material in this repository is licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. You may share and adapt it, including commercially, with appropriate attribution and an indication of changes.
+New original Cohort 2 materials are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may share and adapt them, including commercially, with attribution, an indication of changes and the same or a compatible license for distributed adaptations.
 
-Suggested attribution: **“UXR AI Infrastructure Starter by GraspingAI, licensed CC BY 4.0.”**
-
-See `LICENSE` for details.
-
-The GraspingAI name, logos, and other trademarks are not licensed for reuse by the Creative Commons license.
+Earlier materials retain their [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) permissions. See [LICENSE](LICENSE) for scope, attribution and exclusions.
 
 ---
 
